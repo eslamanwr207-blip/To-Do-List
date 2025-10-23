@@ -1,0 +1,233 @@
+body {
+    background: #f2f2f2;
+}
+
+.categories {
+    display: flex;
+
+    
+}
+
+
+.categories h2{
+    background: rgb(35, 215, 95);
+    width: 20%;
+    margin: 20px 30px;
+    border-radius: 10px;
+    height: 200px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: background-color 0.7s, transform 0.2s;
+    
+
+}
+
+.categories h2:hover{
+    background: rgb(0, 110, 9);
+    width: 20%;
+    margin: 20px 30px;
+    border-radius: 10px;
+    height: 200px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    cursor: pointer;
+    transform: translateY(-0.5px);
+
+    transform: scale(1.1);
+}
+
+
+.categories {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .category-card {
+    padding: 20px;
+    background-color: #f0f8ff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    font-weight: bold;
+    width: 45%;
+
+    display: flex;
+    justify-content: space-between;
+    
+  }
+  
+  .category-card:hover {
+    transform: translateY(-5px);
+    background-color: #e0f7fa;
+  }
+  
+  .category-title {
+    font-size: 1.5rem;
+    color: #333;
+    text-decoration: none;
+  }
+ 
+
+
+
+  .header-with-button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+
+  }
+  
+  .add-category-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #4CAF50;
+    text-align: center;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 20%;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 25px;
+    font-weight: bold;
+
+  }
+  
+  .add-category-button:hover {
+    background-color: #45a049;
+  }
+  
+
+
+  .header-with-button {
+    display: block;
+
+    margin-bottom: 20px;
+    flex-direction: row-reverse; /* هذا هو السر لتحط العنوان يمين والزر يسار */
+  }
+  
+  .page-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+  }
+
+  .category-card button{
+    background: #ff2600;
+    color: white;
+    font-size: 1.2rem;
+  }
+  :hover .category-card button{
+    border: 2px solid #ff2600;
+  }
+  
+
+
+  
+  @media screen and (min-width: 1000px) and (max-width:1200px){
+    .category-card {
+
+      width: 31%;
+    }
+    .category-title {
+      font-size: 1.3rem;
+      color: #333;
+      text-decoration: none;
+    }
+
+      .category-card button{
+        font-size: 1.1rem;
+      }
+  }
+
+
+  @media screen and (min-width: 800px) and (max-width:1000px){
+    .add-category-button{
+      font-size: 20px;
+      width: 30%;
+    }
+    .category-card {
+
+      width: 47%;
+    }
+    .category-title {
+      font-size: 1.3rem;
+      color: #333;
+      text-decoration: none;
+    }
+
+    .category-card button{
+      font-size: 1.1rem;
+    }
+  }
+
+  @media screen and (min-width: 600px) and (max-width:800px){
+    .add-category-button{
+      font-size: 20px;
+      width: 30%;
+    }
+    .category-card {
+
+      width: 47%;
+    }
+    .category-title {
+      font-size: 1.3rem;
+      color: #333;
+      text-decoration: none;
+    }
+    .category-card button{
+      font-size: 1.1rem;
+    }
+  }
+
+  @media screen and (min-width: 400px) and (max-width:600px){
+    .add-category-button{
+      font-size: 20px;
+      width: 50%;
+    }
+    .category-card {
+
+      width: 80%;
+    }
+    .category-title {
+      font-size: 1.3rem;
+      color: #333;
+      text-decoration: none;
+      
+    }
+
+    .category-card button{
+      font-size: 1.1rem;
+    }
+  }
+
+  @media screen and (min-width: 0px) and (max-width:400px){
+    .add-category-button{
+      font-size: 18px;
+      width: 60%;
+    }
+    .category-card {
+
+      width: 90%;
+    }
+    .category-title {
+      font-size: 1.3rem;
+      color: #333;
+      text-decoration: none;
+    }
+
+    .category-card button{
+      font-size: 1.1rem;
+    }
+  }

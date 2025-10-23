@@ -1,0 +1,155 @@
+/* حاوية التفاصيل */
+.details-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); /* تأثير الظل */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* تأثير عند التمرير */
+}
+
+/* عند التمرير على الحاوية */
+.details-container:hover {
+  transform: translateY(10px); /* حرك الحاوية للأعلى عند التمرير */
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2); /* تعزيز الظل عند التمرير */
+}
+
+/* العنوان */
+.details-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: bold;
+  opacity: 0;
+  animation: fadeIn 1s ease-out forwards; /* حركة عند ظهور العنوان */
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* بطاقة التفاصيل */
+.details-card {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+/* التأثير عند التمرير على البطاقة */
+.details-card:hover {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* العناصر داخل البطاقة */
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  transition: background-color 0.2s ease;
+}
+
+.detail-item:hover {
+  border-radius: 8px;
+}
+
+.label {
+  font-weight: bold;
+  color: #333;
+  text-transform: capitalize;
+}
+
+.content {
+  color: #555;
+  font-weight: normal;
+  text-align: left;
+  transition: color 0.2s ease;
+}
+
+.content:hover {
+  color: #007bff; /* تغيير اللون عند التمرير على المحتوى */
+}
+
+/* وصف المنشور */
+.description-item {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.description-item .label {
+  font-weight: bold;
+  color: #333;
+}
+
+.description-item .content {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.description-item .content:hover {
+  color: #28a745; /* تغيير اللون عند التمرير على الوصف */
+  font-style: italic;
+  transform: scale(1.05); /* تكبير النص عند التمرير */
+}
+
+/* تأثير الحركة للظهور التدريجي للعناصر */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.detail-item,
+.description-item {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+.buttons{
+  width: 100%;
+  display: block;
+  margin-top: 10px;
+
+}
+
+.buttons button{
+  margin-top: 10px;
+  color: white;
+  width: 100%;
+}
+.edit-button{
+  background: #007bff;
+}
+
+:hover.edit-button{
+  background: #007bff;
+    color: white;
+
+}
+
+
+.delete-button{
+  background: #ff2600;
+}
+
+:hover.delete-button{
+  background: #ff2600;
+  color: white;
+
+}

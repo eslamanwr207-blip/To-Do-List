@@ -1,0 +1,121 @@
+.page-title{
+  margin-top: 30px;
+  text-align: center;
+  font-size: 30px;
+}
+
+.add-post-button{
+  background: rgb(7, 205, 0);
+  width: 20%;
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+}
+
+.posts-grid{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+.post-card{
+  width: 45%;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+  margin: 10px;
+  font-size: 25px;
+  padding: 20px 20px;
+  text-align: center;
+  font-weight: bold;
+
+  transition: 0.3s;
+
+  
+
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+  background-color: #e0f7fa;
+}
+
+.post-card a{
+  text-decoration: none;
+  color: black;
+}
+
+@media screen and (min-width: 1000px) and (max-width:1200px){
+  .post-card{
+    width: 45%;
+    margin: 10px;
+    font-size: 22px;
+    padding: 20px 20px;
+  }
+
+  .add-post-button{
+    width: 30%;
+
+  }
+}
+
+@media screen and (min-width: 800px) and (max-width:1000px){
+  .post-card{
+    width: 45%;
+    margin: 10px;
+    font-size: 20px;
+    padding: 20px 20px;
+  
+  }
+
+  .add-post-button{
+    width: 40%;
+
+  }
+}
+
+@media screen and (min-width: 600px) and (max-width:800px){
+  .page-title{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 30px;
+  }
+  .post-card{
+    width: 45%;
+    margin: 10px;
+    font-size: 20px;
+    padding: 20px 20px;
+  
+  }
+
+  .add-post-button{
+    font-size: 22px;
+    width: 40%;
+
+  }
+}
+
+
+@media screen and (min-width: 0px) and (max-width:600px){
+  .page-title{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 30px;
+  }
+  .post-card{
+    width: 90%;
+    margin: 10px;
+    font-size: 18px;
+    padding: 20px 20px;
+  
+  }
+
+  .add-post-button{
+    font-size: 20px;
+    width: 60%;
+
+  }
+}
